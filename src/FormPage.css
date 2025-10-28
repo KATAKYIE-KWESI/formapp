@@ -1,0 +1,142 @@
+/* Reset and base styles */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Titles */
+.title {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  text-align: center;
+  margin-top: 40px;
+  color: #ffd369;
+}
+
+/* Form styling */
+.form-card {
+  display: flex;
+  flex-direction: column;
+  background: #1f1f2e;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.form-card input,
+.form-card textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2b2b40;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.form-card input::placeholder,
+.form-card textarea::placeholder {
+  color: #aaa;
+}
+
+.form-card textarea {
+  resize: none;
+  height: 100px;
+}
+
+.form-card button {
+  background: #ffd369;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.form-card button:hover {
+  background: #ffca3a;
+  transform: translateY(-2px);
+}
+
+/* Status message */
+.status {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Entries list */
+.entries {
+  margin-top: 25px;
+}
+
+.entry-card {
+  background: #2b2b40;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.2s ease;
+}
+
+.entry-card:hover {
+  transform: scale(1.02);
+}
+
+.entry-card h3 {
+  color: #ffd369;
+  margin: 0;
+}
+
+.entry-card .message {
+  font-style: italic;
+  margin-top: 8px;
+}
+
+.timestamp {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #ccc;
+  text-align: right;
+}
+
+.empty {
+  text-align: center;
+  color: #bbb;
+}
+
+.navbar {
+  background: #4a90e2;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
